@@ -1,4 +1,9 @@
 # Capstone-Project-retail analysis 
+https://youtu.be/6iTNEro9Giw
+
+
+
+
 how to run it 
 
 
